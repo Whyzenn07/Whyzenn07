@@ -43,7 +43,7 @@ I focus on maintainable architecture, clean UI/UX, and shipping live, verifiable
 | **Neural Book Software (SKIPS OCR)** | Full Stack · AI / OCR | Python, FastAPI, React, Vite, OCR, Docker | [Live UI Demo](https://whyzenn07.github.io/Neural-Book-Software/) · [Code](https://github.com/Whyzenn07/Neural-Book-Software) |
 | **Get Connectx — Media & Community** | Full Stack · CMS | WordPress, PHP, Elementor, WooCommerce, MySQL | [Website](https://getconnectx.com) |
 | **COSAN — Coffee Sanctuary Yogyakarta** | Frontend · Brand & E-Menu | Next.js, React, TypeScript, CSS | [Live Demo](https://cosan-kopi-jogja-web.vercel.app) |
-| **Expense & Budget Visualizer** | Frontend · Interactive App | JavaScript, HTML5, CSS3, Chart.js, LocalStorage | [Live Demo](https://whyzenn07.github.io/CodingCamp-30Mar26-WahyuArgoMulyo/) · [Code](https://github.com/Whyzenn07/CodingCamp-30Mar26-WahyuArgoMulyo) |
+| **SKIPS University — B.Tech CS Landing Page** | Frontend · Higher Ed Landing | Next.js, React, TypeScript, Tailwind CSS | [Live Demo](https://skips-university-landing-page.vercel.app) |
 | **Malware Detection ML System** | Machine Learning | Python, Scikit-Learn, SVM, Naive Bayes | [Code](https://github.com/Whyzenn07/Malware-Detection-ML) |
 | **RFM Customer Segmentation** | Data Analytics | Python, Pandas, Scikit-Learn, Jupyter | [Notebook](https://github.com/Whyzenn07/rfm-customer-segmentation) |
 

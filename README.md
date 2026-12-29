@@ -44,6 +44,7 @@ I focus on maintainable architecture, clean UI/UX, and shipping live, verifiable
 | **Get Connectx — Media & Community** | Full Stack · CMS | WordPress, PHP, Elementor, WooCommerce, MySQL | [Website](https://getconnectx.com) |
 | **COSAN — Coffee Sanctuary Yogyakarta** | Frontend · Brand & E-Menu | Next.js, React, TypeScript, CSS | [Live Demo](https://cosan-kopi-jogja-web.vercel.app) |
 | **SKIPS University — B.Tech CS Landing Page** | Frontend · Higher Ed Landing | Next.js, React, TypeScript, Tailwind CSS | [Live Demo](https://skips-university-landing-page.vercel.app) |
+| **Wazuh SIEM — SOC Threat Intel & ISO 27001 Lab** | Cyber Security · SOC & Compliance | Wazuh SIEM, XML Rules, MITRE ATT&CK, ISO 27001, React | [Live Demo](https://wazuh-soc-threat-intel-lab.vercel.app) · [Code](https://github.com/Whyzenn07/wazuh-soc-threat-intel-lab) |
 | **Malware Detection ML System** | Machine Learning | Python, Scikit-Learn, SVM, Naive Bayes | [Code](https://github.com/Whyzenn07/Malware-Detection-ML) |
 | **RFM Customer Segmentation** | Data Analytics | Python, Pandas, Scikit-Learn, Jupyter | [Notebook](https://github.com/Whyzenn07/rfm-customer-segmentation) |
 
@@ -82,6 +83,12 @@ I focus on maintainable architecture, clean UI/UX, and shipping live, verifiable
 ![PyTorch](https://img.shields.io/badge/PyTorch-111827?style=flat-square&logo=pytorch&logoColor=EE4C2C)
 ![Pandas](https://img.shields.io/badge/Pandas-111827?style=flat-square&logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-111827?style=flat-square&logo=jupyter&logoColor=F37626)
+
+**Cyber Security & Compliance**  
+![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-111827?style=flat-square&logo=wazuh&logoColor=00A9E0)
+![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=FCC624)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-111827?style=flat-square&logo=shield&logoColor=00c8ff)
+![ISO 27001](https://img.shields.io/badge/ISO%2FIEC_27001-111827?style=flat-square&logo=checkmarx&logoColor=22c55e)
 
 ---
 
